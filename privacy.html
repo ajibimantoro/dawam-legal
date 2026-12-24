@@ -37,7 +37,7 @@
   <li><strong>Jeda:</strong> tanggal mulai dan selesai jika kamu memakai fitur Jeda untuk hari tanpa salat atau puasa. Kami tidak menanyakan atau menyimpan alasannya.</li>
   <li><strong>Halaqah:</strong> lingkaran yang kamu buat atau ikuti (nama lingkaran, kode undangan, tanggal bergabung), serta doa atau semangat yang kamu kirim dan terima.</li>
   <li><strong>Pemakaian aplikasi:</strong> hari apa saja Dawam dibuka, beserta versi aplikasi dan jenis ponsel (Android atau iOS), untuk mengetahui apakah Dawam membantu. Tidak berisi ibadah apa pun, tidak pernah dijual, tidak memakai alat analitik pihak ketiga, dan ikut terhapus saat kamu menghapus akun.</li>
-  <li><strong>Kabar halaqah:</strong> zona waktu ponselmu, apakah kamu mau menerima kabar halaqah, dan tanggal kabar yang sudah dikirim. Kalau notifikasi kamu izinkan, kami juga menyimpan token, yaitu semacam alamat supaya notifikasi sampai ke ponselmu. Token ini dihapus saat kamu keluar, mematikan kabar halaqah, atau menghapus akun (kalau sedang offline, dihapus begitu aplikasi dibuka lagi dengan internet). Kalau aplikasi tidak dibuka selama 60 hari, token tidak dipakai lagi dan akan dihapus.</li>
+  <li><strong>Kabar halaqah:</strong> zona waktu ponselmu, apakah kamu mau menerima kabar halaqah, dan tanggal kabar yang sudah dikirim. Kalau notifikasi kamu izinkan, kami juga menyimpan token, yaitu semacam alamat supaya notifikasi sampai ke ponselmu. Token ini dihapus saat kamu keluar, mematikan kabar halaqah, atau menghapus akun (kalau sedang offline, dihapus begitu aplikasi dibuka lagi dengan internet). Kalau aplikasi tidak dibuka selama 60 hari, token tidak dipakai lagi dan akan dihapus. Token yang sama juga dipakai untuk memberi tahu kamu kalau kajian di majelis yang pengingatnya kamu nyalakan dibatalkan, dipindah, atau jadwalnya berubah; kami mencatat kabar kajian mana yang sudah dikirim.</li>
   <li><strong>Majelis dan kajian:</strong> majelis, jadwal kajian, dan perubahan jadwal yang kamu buat bersifat publik: semua pengguna Dawam bisa melihatnya. Titik lokasi masjid yang kamu simpan juga publik, jadi simpan hanya lokasi tempat kajian, bukan lokasi rumahmu. Kami juga menyimpan majelis yang kamu ikuti, pengaturan pengingatnya, tanda "insya Allah hadir", siapa pengurus tiap majelis, dan laporan yang kamu kirim.</li>
 </ul></div>
 <p>Riwayat ibadahmu disimpan selama akunmu ada. Hari yang terlewat tidak menghapus apa pun.</p>
@@ -46,7 +46,7 @@
 <p>Ponselmu menyimpan status masuk, pengaturanmu, lokasi perkiraan terakhir, dan jadwal pengingat. Supaya Dawam tetap bisa dipakai tanpa internet, daftar ibadah dan centang terakhirmu (termasuk sedekah) juga disimpan di situ.</p>
 <p>Saat kamu keluar, salinan itu dihapus. Satu pengecualian: centang yang belum sempat terkirim kami biarkan sampai kamu masuk lagi, supaya tidak hilang. Kalau kamu menghapus akun dari ponsel ini, semuanya ikut terhapus, kecuali hitungan notifikasi harian dan, bila sedang offline, token notifikasi yang masih menunggu dihapus.</p>
 <p>Kalau kamu memakai rincian rakaat shalat rawatib, catatannya hanya ada di ponselmu. Catatan itu tidak dikirim ke server, tidak dilihat teman halaqah, dan ikut terhapus saat kamu menghapus akun.</p>
-<p>Pengingat shalat dan ibadah dibuat oleh ponselmu sendiri. Yang dikirim dari server hanya kabar halaqah.</p>
+<p>Pengingat shalat dan ibadah dibuat oleh ponselmu sendiri. Yang dikirim dari server hanya kabar halaqah dan kabar perubahan jadwal kajian.</p>
 
 <h2>Siapa yang bisa melihat</h2>
 <ul>
@@ -67,8 +67,8 @@
 <ul>
   <li><strong>Supabase</strong> menyimpan akun, data, dan foto. Server Supabase berada di luar Indonesia. Seperti layanan internet lain, alamat IP dan catatan teknis dapat terekam.</li>
   <li><strong>Layanan pengiriman email</strong> yang dipakai Supabase untuk mengirim kode masuk menerima alamat emailmu.</li>
-  <li><strong>Apple atau Google</strong> menerima koordinat lokasimu saat ponsel menerjemahkannya menjadi nama kota. Mereka juga mengantarkan notifikasi halaqah ke ponselmu, sehingga teks notifikasi itu melewati layanan mereka.</li>
-  <li><strong>Expo</strong> meneruskan notifikasi halaqah: ia menerima token notifikasi, data teknis ponsel untuk membuat token itu, dan teks notifikasi (termasuk nama pengirim).</li>
+  <li><strong>Apple atau Google</strong> menerima koordinat lokasimu saat ponsel menerjemahkannya menjadi nama kota. Mereka juga mengantarkan notifikasi halaqah dan kajian ke ponselmu, sehingga teks notifikasi itu melewati layanan mereka.</li>
+  <li><strong>Expo</strong> meneruskan notifikasi halaqah dan kajian: ia menerima token notifikasi, data teknis ponsel untuk membuat token itu, dan teks notifikasi (termasuk nama pengirim).</li>
   <li><strong>Expo</strong> juga menyediakan pembaruan aplikasi. Saat aplikasi memeriksa pembaruan, informasi teknis (jenis sistem, versi aplikasi, pengenal acak pemasangan) dan alamat IP terkirim.</li>
   <li>Jika kamu memakai tombol <strong>bagikan</strong>, gambar dikirim ke aplikasi yang kamu pilih sendiri.</li>
 </ul>
